@@ -1,3 +1,5 @@
+![Caesar Cipher Tool](assets/Caesar-cipher-tool.jpg)
+
 # Caesar Cipher Tool
 
 A Python program that encrypts and decrypts messages using the Caesar Cipher algorithm, with analysis of the input message.

@@ -1,12 +1,69 @@
-# Caesar Cipher Tool
-The Caesar Cipher Tool is a Python program that allows users to encrypt and decrypt messages using the Caesar Cipher algorithm. It also provides an analysis of the input message, including the count of alphabetic characters, digits, and special characters.
-## Features
-- **Encryption and Decryption:** Users can choose to either encrypt or decrypt a message.
-- **Shift Value:** The tool accepts a shift value to determine the encryption or decryption pattern.
-- **Message Analysis:** Provides information about the input message, such as the first and last characters, total characters, alphabetic characters, digits, and special characters.
-## Usage
-1. Run the `caesar_cipher_tool.py` script using Python.
-2. Choose whether you want to encrypt or decrypt a message by entering 'E' for encryption, 'D' for decryption, or 'Q' to quit.
-3. Enter the message you want to encrypt or decrypt.
-4. If encrypting, provide a shift value to determine the encryption pattern.
-5. The program will output the encrypted or decrypted message along with an analysis of the input message.
+<div align="center">
+
+# 🔐 CAESAR CIPHER TOOL
+
+```text
+$ python Task1.py
+[+] mode      : encrypt / decrypt
+[+] shift     : user-defined key
+[+] analysis  : letters / digits / special chars
+[+] status    : ready
+```
+
+**Classical cryptography, implemented from scratch in Python.**
+Encrypt it. Decrypt it. Analyze what is inside the message.
+
+</div>
+
+---
+
+## `> what_it_does`
+
+- **Encrypt / decrypt** any message with a Caesar shift key
+- **Message analysis** — first/last character, total length, alphabetic count, digit count, special-character count
+- Interactive CLI loop: `E` encrypt · `D` decrypt · `Q` quit
+
+## `> how_it_works`
+
+```text
+plain text  ->  shift each letter by N positions  ->  cipher text
+cipher text ->  shift back by N positions         ->  plain text
+```
+
+The Caesar cipher is one of the oldest known encryption techniques —
+simple, breakable, and the perfect first step into cryptography.
+
+## `> run_it`
+
+```bash
+python Task1.py
+```
+
+No dependencies. Pure Python.
+
+## `> stack`
+
+```text
+language : Python 3
+concept  : substitution cipher, character analysis
+origin   : Prodigy InfoTech cybersecurity internship task
+```
+
+## `> scope`
+
+```text
+mode : EDUCATIONAL
+```
+
+Built to learn how ciphers work. For real security, use modern
+algorithms like AES — Caesar is history, not protection.
+
+---
+
+<div align="center">
+
+```text
+CAESAR CIPHER :: shift the alphabet, hide the message
+```
+
+</div>
